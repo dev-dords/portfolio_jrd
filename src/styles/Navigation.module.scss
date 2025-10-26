@@ -1,0 +1,62 @@
+.appBar {
+  background: rgba(0, 0, 0, 0.9) !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1) !important;
+  color: white !important;
+}
+
+.brand {
+  font-weight: 700 !important;
+  font-size: 1.5rem !important;
+  flex-grow: 1;
+}
+
+.desktopNav {
+  display: flex;
+  gap: 1rem;
+
+  @media (max-width: 900px) {
+    display: none;
+  }
+}
+
+.navButton {
+  color: white !important;
+  background-color: transparent !important;
+  &:hover {
+    color: #ff6b00 !important;
+  }
+}
+
+.menuButton {
+  display: none !important;
+  color: white !important;
+
+  @media (max-width: 900px) {
+    display: flex !important;
+  }
+}
+
+.mobileDrawer {
+  :global(.MuiDrawer-paper) {
+    background-color: rgba(0, 0, 0, 0.95) !important;
+    color: white !important;
+  }
+}
+
+.drawer {
+  width: 250px;
+  padding: 1rem;
+}
+
+.drawerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+
+  button {
+    color: #ff6b00 !important;
+  }
+}

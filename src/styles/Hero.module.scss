@@ -1,0 +1,141 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #ff6b00 0%, #1a1a1a 100%);
+  color: white;
+  padding: 2rem 0;
+  margin-top: 64px;
+
+  @media (max-width: 600px) {
+    margin-top: 56px;
+  }
+}
+
+.heroContent {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  padding: 2rem 0;
+
+  @media (max-width: 960px) {
+    flex-direction: column-reverse;
+    gap: 3rem;
+    text-align: center;
+  }
+}
+
+.textContent {
+  flex: 1;
+
+  @media (min-width: 961px) {
+    text-align: left;
+  }
+}
+
+.title {
+  margin-bottom: 1rem !important;
+  color: white !important;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.subtitle {
+  margin-bottom: 1.5rem !important;
+  color: rgba(255, 255, 255, 0.95) !important;
+  font-weight: 500 !important;
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+.description {
+  margin-bottom: 2rem !important;
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-size: 1.125rem !important;
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.buttons {
+  animation: fadeInUp 0.8s ease-out 0.6s both;
+
+  @media (max-width: 960px) {
+    justify-content: center;
+  }
+
+  @media (max-width: 600px) {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  button {
+    background: white !important;
+    color: #ff6b00 !important;
+
+    &:nth-child(2) {
+      background: transparent !important;
+      color: white !important;
+      border-color: white !important;
+    }
+
+    &:hover {
+      background: #ff6b00 !important;
+      color: white !important;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+    }
+  }
+}
+
+.imageContainer {
+  flex: 0 0 370px;
+  animation: fadeInUp 0.8s ease-out 0.3s both;
+
+  @media (max-width: 960px) {
+    flex: 0 0 auto;
+  }
+}
+
+.imageWrapper {
+  position: relative;
+  width: 370px;
+  height: 370px;
+  border-radius: 0;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.3),
+    0 0 0 6px rgba(255, 255, 255, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  // transform: translateX(5px) rotate(-1deg);
+  overflow: hidden;
+
+  @media (max-width: 600px) {
+    width: 280px;
+    height: 280px;
+  }
+}
+
+.profileImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url('/taipei/taipei-01.jpeg');
+  transition: background-image 0.4s ease;
+
+  .imageWrapper:hover & {
+    // transform: rotate(1deg) translateY(0.5px) translateX(-2px);
+    background-image: url('/taipei/taipei-03.jpeg');
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
